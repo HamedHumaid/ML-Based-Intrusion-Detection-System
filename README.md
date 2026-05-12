@@ -1,6 +1,6 @@
 # Network Traffic Attack Detection using Decision Tree
 
-## Steps To Follow
+## Follow These Steps 
 
 1. Collect normal and attack traffic samples.
 2. Convert PCAP files to CSV using CICFlowMeter or any network traffic analyzer.
